@@ -1,1 +1,27 @@
-{"name":"mihnati","private":true,"version":"0.1.0","type":"module","scripts":{"dev":"vite","build":"vite build","preview":"vite preview"},"dependencies":{"@supabase/supabase-js":"2.89.0","react":"19.2.0","react-dom":"19.2.0"},"devDependencies":{"@vitejs/plugin-react":"5.1.2","vite":"7.2.2"}}
+{
+  "name": "mihnati",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "mobile:sync": "npm run build && cap sync",
+    "mobile:android": "npm run build && cap sync android",
+    "mobile:ios": "npm run build && cap sync ios"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.89.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "@capacitor/core": "9.2.1",
+    "@capacitor/android": "9.2.1",
+    "@capacitor/ios": "9.2.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "5.1.2",
+    "vite": "7.2.2",
+    "@capacitor/cli": "9.2.1"
+  }
+}
