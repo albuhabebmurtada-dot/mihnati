@@ -24,13 +24,15 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-          cache: npm
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: "21"
+      - uses: android-actions/setup-android@v3
       - name: Install dependencies
         run: npm install
+      - name: Install Android SDK packages
+        run: yes | sdkmanager "platform-tools" "platforms;android-37" "build-tools;37.0.0"
       - name: Build web app
         run: npm run build
       - name: Generate Android project
@@ -64,6 +66,8 @@ jobs:
         run: npx cap add ios
       - name: Sync native project
         run: npx cap sync ios
+      - name: Verify Xcode version
+        run: xcodebuild -version
       - name: Build simulator app
         run: |
           xcodebuild \
