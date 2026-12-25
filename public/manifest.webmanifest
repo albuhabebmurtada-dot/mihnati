@@ -1,0 +1,22 @@
+{
+  "id": "/",
+  "name": "مهنتي | MIHNATI",
+  "short_name": "مهنتي",
+  "description": "منصة فرص العمل في جميع محافظات العراق",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f7f9fc",
+  "theme_color": "#10243a",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
