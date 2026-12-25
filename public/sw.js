@@ -1,4 +1,4 @@
-const CACHE_NAME = "mihnati-shell-v3";
+const CACHE_NAME = "mihnati-shell-v4";
 const SHELL = ["/", "/manifest.webmanifest", "/icon.svg", "/icon-192.png", "/icon-512.png"];
 
 self.addEventListener("install", event => {
@@ -35,7 +35,7 @@ self.addEventListener("fetch", event => {
     event.respondWith(
       fetch(request)
         .then(response => {
-          if (response.ok) {
+          if (response.ok && url.pathname === "/") {
             const copy = response.clone();
             event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.put("/", copy)));
           }
