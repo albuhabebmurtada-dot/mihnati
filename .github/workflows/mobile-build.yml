@@ -34,7 +34,7 @@ jobs:
       - name: Install dependencies
         run: npm install
       - name: Install Android SDK packages
-        run: yes | sdkmanager "platform-tools" "platforms;android-37" "build-tools;37.0.0"
+        run: yes | sdkmanager "platform-tools" "platforms;android-37.0" "build-tools;37.0.0"
       - name: Build web app
         run: npm run build
       - name: Generate Android project
